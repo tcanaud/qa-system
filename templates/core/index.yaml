@@ -1,0 +1,29 @@
+qa_version: "1.0"
+
+# ── Generation Metadata ──────────────────────────────
+feature_id: "{{feature_id}}"
+generated: "{{timestamp}}"
+generator: "qa.plan"
+
+# ── Source Checksums (freshness tracking) ─────────────
+checksums:
+  spec_md:
+    path: "specs/{{feature_id}}/spec.md"
+    sha256: "{{spec_sha256}}"
+  agreement_yaml:
+    path: ".agreements/{{feature_id}}/agreement.yaml"
+    sha256: null    # null if no agreement exists
+
+# ── Script Mappings ───────────────────────────────────
+scripts: []
+  # - filename: "test-example.sh"
+  #   criterion_ref: "US1.AC1"
+  #   criterion_text: "Given ... When ... Then ..."
+  #   type: "acceptance"   # acceptance | interface | edge-case
+
+# ── Summary ───────────────────────────────────────────
+total_scripts: 0
+by_type:
+  acceptance: 0
+  interface: 0
+  edge_case: 0

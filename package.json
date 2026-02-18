@@ -1,0 +1,31 @@
+{
+  "name": "@tcanaud/qa-system",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Governance-native QA verification — generate executable test scripts from specifications and agreements, produce PASS/FAIL verdicts, and feed findings into the product pipeline.",
+  "bin": {
+    "qa-system": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/"
+  ],
+  "keywords": [
+    "kai",
+    "qa",
+    "testing",
+    "governance",
+    "verification",
+    "claude-code"
+  ],
+  "author": "Thibaud Canaud",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tcanaud/qa-system.git"
+  }
+}
